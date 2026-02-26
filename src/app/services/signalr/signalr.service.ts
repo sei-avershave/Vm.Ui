@@ -161,6 +161,7 @@ export class SignalRService {
         userId: string,
         lastSeen: string,
         teamIds: Array<string>,
+        viewIds?: Array<string>,
       ) => {
         const vmUser: Partial<VmUser> = {
           activeVmId: vmId,
